@@ -19,3 +19,10 @@
 - https://sites.google.com/apps.wylieisd.net/acwiki/gmes?authuser=0
 - https://wizardsbasketball.com/
 - https://sites.google.com/view/ac-wiki-games
+- https://tbg95.s3.amazonaws.com/index.html
+- https://prx.688.org/ 
+- https://tbg95.ohbah.com/
+- https://tbg95.zanity.net/
+- https://tbg95.tru.io/
+- https://tbg95.mooo.com/
+-  https://sio.sly.io/
