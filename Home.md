@@ -1,6 +1,6 @@
 Welcome to the Black Market wiki!
 
-Many have passed and fallen. Will you be one to tread through the school year safely?
+Please use this stuff to help kill your boredom. 
 
 (Calculator is games)
 (District Approved Sites is Proxies)
